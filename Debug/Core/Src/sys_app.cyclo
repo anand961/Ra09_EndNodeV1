@@ -1,0 +1,11 @@
+C:/Users/pc/STM32Cube/Repository/STM32Cube_FW_WL_V1.3.1/Drivers/STM32WLxx_HAL_Driver/Inc/stm32wlxx_ll_system.h:1880:26:LL_FLASH_GetUDN	1
+C:/Users/pc/STM32Cube/Repository/STM32Cube_FW_WL_V1.3.1/Drivers/STM32WLxx_HAL_Driver/Inc/stm32wlxx_ll_system.h:1890:26:LL_FLASH_GetDeviceID	1
+C:/Users/pc/STM32Cube/Repository/STM32Cube_FW_WL_V1.3.1/Drivers/STM32WLxx_HAL_Driver/Inc/stm32wlxx_ll_system.h:1900:26:LL_FLASH_GetSTCompanyID	1
+../Core/Src/sys_app.c:74:6:SystemApp_Init	1
+../Core/Src/sys_app.c:82:9:GetBatteryLevel	1
+../Core/Src/sys_app.c:93:9:GetTemperatureLevel	1
+../Core/Src/sys_app.c:103:6:GetUniqueId	2
+../Core/Src/sys_app.c:143:6:GetDevAddr	2
+../Core/Src/sys_app.c:179:19:HAL_InitTick	1
+../Core/Src/sys_app.c:198:10:HAL_GetTick	2
+../Core/Src/sys_app.c:230:6:HAL_Delay	1
